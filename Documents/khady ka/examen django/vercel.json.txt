@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "bibliothecqueprojet/wsgi.py",
+      "src": "bibliotheque_project/wsgi.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "bibliothecqueprojet/wsgi.py"
+      "dest": "bibliotheque_project/wsgi.py"
     }
   ]
 }
