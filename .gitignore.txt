@@ -1,0 +1,4 @@
+env_bibliotheque/
+db.sqlite3
+__pycache__/
+*.pyc
